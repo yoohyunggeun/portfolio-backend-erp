@@ -7,10 +7,12 @@
 !src/main/java/dev/
 !src/main/resources/container/
 !src/main/resources/db/
+!src/main/resources/production/
 !src/main/java/dev/portfolio/
 !src/main/resources/db/migration/
 !src/main/java/dev/portfolio/erp/
 !Dockerfile
+!Dockerfile.production
 !pom.xml
 !docker/Healthcheck.java
 !src/main/java/dev/portfolio/erp/Api.java
@@ -18,6 +20,7 @@
 !src/main/java/dev/portfolio/erp/Bootstrap.java
 !src/main/java/dev/portfolio/erp/Boundary.java
 !src/main/java/dev/portfolio/erp/ContainerFixture.java
+!src/main/java/dev/portfolio/erp/DemoBootstrap.java
 !src/main/java/dev/portfolio/erp/DemoModel.java
 !src/main/java/dev/portfolio/erp/DemoService.java
 !src/main/java/dev/portfolio/erp/ErpService.java
@@ -25,6 +28,8 @@
 !src/main/java/dev/portfolio/erp/Migrate.java
 !src/main/java/dev/portfolio/erp/Money.java
 !src/main/java/dev/portfolio/erp/Problem.java
+!src/main/java/dev/portfolio/erp/ProductionEpochTransition.java
+!src/main/java/dev/portfolio/erp/ProductionMigration.java
 !src/main/java/dev/portfolio/erp/RuntimeConfig.java
 !src/main/resources/application.properties
 !src/main/resources/container/runtime-grants.sql
@@ -33,4 +38,6 @@
 !src/main/resources/db/migration/V003__permanent_deletion.sql
 !src/main/resources/db/migration/V004__archive_restore.sql
 !src/main/resources/db/migration/V005__visitor_demo.sql
+!src/main/resources/db/migration/V006__durable_demo_bootstrap.sql
+!src/main/resources/production/runtime-grants.sql
 !.dockerignore

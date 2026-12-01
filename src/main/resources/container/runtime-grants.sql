@@ -52,3 +52,5 @@ GRANT UPDATE(response_json,response_status,etag) ON erp_sandbox.idempotency_reco
 GRANT UPDATE(role) ON erp_sandbox.membership TO 'erp_runtime'@'%';
 GRANT UPDATE(sale_unit_price,cost_unit_price,tax_type,tax_rate_bps,supply_amount,tax_amount,total_amount) ON erp_sandbox.order_line TO 'erp_runtime'@'%';
 GRANT UPDATE(token_hash) ON erp_sandbox.app_session TO 'erp_runtime'@'%';
+
+GRANT SELECT,INSERT,UPDATE ON erp_sandbox.demo_bootstrap TO 'erp_demo'@'%';

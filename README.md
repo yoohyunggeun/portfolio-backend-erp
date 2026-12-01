@@ -63,3 +63,10 @@ This dev candidate moves to the supported Spring Boot 4.1 patch line. The offici
 Readiness validates the exact candidate migration versions and rejects failed or unexpected history entries. Native bootstrap and migration commands keep their explicit native baseline; isolated container and production profiles require their matching additional migration.
 
 Source packaging and selected pure checks are separate from the ongoing isolated database, HTTP, UI, restore and resource campaign. Partial observations must not be interpreted as a completed six-application campaign, security clearance or operating release. Existing failures and rechecks are retained privately.
+
+
+### Additional isolated pricing checks
+
+`Stage6PricingLegacyChecks` covers legacy unknown prices separately from zero, rejected unpriced commands and transaction rollback, explicit repricing, preserved order snapshots, and current-role filtering of cached cost data. It creates and cleans only a new owned fixture. Run it only in the fixed isolated rehearsal environment with test-only credentials; never point test jobs at a real portfolio database.
+
+A focused native domain subset has been exercised separately. This does not establish HTTP or browser coverage, request admission, throughput, a complete developer campaign, security clearance, or deployment readiness.

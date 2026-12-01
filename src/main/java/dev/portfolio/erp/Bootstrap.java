@@ -7,7 +7,7 @@ final class Bootstrap{
   try(Connection c=DriverManager.getConnection(url.replace("/erp_sandbox?","/?"),"root","");Statement st=c.createStatement()){
    try(ResultSet r=st.executeQuery("SELECT COUNT(*) FROM information_schema.schemata WHERE schema_name='erp_sandbox'")){r.next();if(r.getInt(1)!=0)throw new IllegalStateException("existing_schema_rejected");}st.execute("CREATE DATABASE erp_sandbox CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_cs");
   }
-  Flyway.configure().dataSource(url,"root","").locations("classpath:db/migration").load().migrate();
+  Flyway.configure().dataSource(url,"root","").locations("classpath:db/migration").target("005").load().migrate();
   String orgA="41000000-0000-0000-0000-000000000001",orgB="41000000-0000-0000-0000-000000000002",managerA="42000000-0000-0000-0000-000000000001",salesA="42000000-0000-0000-0000-000000000002",managerB="42000000-0000-0000-0000-000000000003";Map<String,String> sessions=new LinkedHashMap<>();
   try(Connection c=DriverManager.getConnection(url,"root","");Statement st=c.createStatement()){
    st.executeUpdate("INSERT INTO organization VALUES('"+orgA+"','유통 데모 A'),('"+orgB+"','독립 데모 B')");st.executeUpdate("INSERT INTO app_user VALUES('"+managerA+"','재고 관리자'),('"+salesA+"','영업 담당'),('"+managerB+"','B 관리자')");

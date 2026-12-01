@@ -31,6 +31,7 @@
 !src/main/java/dev/portfolio/erp/ProductionEpochTransition.java
 !src/main/java/dev/portfolio/erp/ProductionMigration.java
 !src/main/java/dev/portfolio/erp/RuntimeConfig.java
+!src/main/java/dev/portfolio/erp/SchemaReadiness.java
 !src/main/resources/application.properties
 !src/main/resources/container/runtime-grants.sql
 !src/main/resources/db/migration/V001__erp_schema.sql
